@@ -38,4 +38,4 @@ Using SSMS:
 
 
 
-[ssisCatalog]:SSIS/ssms-integration-services-catalog.png
+[ssisCatalog]:../Images/SSIS/ssms-integration-services-catalog.png
