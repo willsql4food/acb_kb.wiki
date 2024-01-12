@@ -15,3 +15,11 @@
 
 > [!CAUTION]
 > Negative potential consequences of an action.
+
+## Also, consider LATEX
+
+Though there are some Github support concerns
+
+And that `\space` makes it really wonky
+
+$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
