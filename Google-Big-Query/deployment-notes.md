@@ -1,13 +1,5 @@
 # Deploying Azure Data Factory - Google Analytics Capture
 
-## Terms & Acronyms
-
-__GA4__ - Google Analytics 4
-
-__GBQ__ - Google Big Query
-
-__ADF__ - Azure Data Factory
-
 ## Background
 
 GA4 data can be imported to Azure using ADF via GBQ.  The GA4 data are emitted to GBQ daily, and each day's data is stored in its own table (e.g. _events_20240116_)
@@ -26,7 +18,8 @@ GBQ cost is partially based on the amount of data stored, so it's prudent to del
 * Setup GA to emit data to GBQ 
     * `users`, `pseudonymous_users`, `events`
 * In your Google Project, create a service account credential and capture key file
-* Place key file on Self-Hosted Integration Runtime (shirt) host
+* Place key file on Self-Hosted Integration Runtime host
+* Assure Java Runtime Environment is installed on the SHIRT host
 * Configure a Linked Service to use the shirt and the key file
     * Test connection
 
@@ -38,3 +31,15 @@ GBQ cost is partially based on the amount of data stored, so it's prudent to del
     * Include mechanism for refresh load
     * Include flag for source table deletion
     * Determine if this can be accomplished in existing Watermark scheme
+
+## Terms & Acronyms
+
+__GA4__ - Google Analytics 4
+
+__GBQ__ - Google Big Query
+
+__ADF__ - Azure Data Factory
+
+__SHIRT__ - Self-Hosted Integration RunTime
+
+__JRE__ - Java Runtime Environment
