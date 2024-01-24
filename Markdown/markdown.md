@@ -16,20 +16,24 @@ flowchart
 
 ### This shows nicely in Github, but not Visual Studio Code
 > [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
-> `[!NOTE`
+> Highlights information that users should take into account, even when skimming.  
+> Use `> [!NOTE]`
 
 > [!TIP]
-> Optional information to help a user be more successful.
+> Optional information to help a user be more successful.  
+> Use `> [!TIP]`
 
 > [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
+> Crucial information necessary for users to succeed.  
+> Use `> [!IMPORTANT]`
 
 > [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
+> Critical content demanding immediate user attention due to potential risks.  
+> Use `> [!WARNING]`
 
 > [!CAUTION]
-> Negative potential consequences of an action.
+> Negative potential consequences of an action.  
+> Use `> [!CAUTION]`
 
 ### Also, consider LATEX
 
