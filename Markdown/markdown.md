@@ -17,6 +17,7 @@ flowchart
 ### This shows nicely in Github, but not Visual Studio Code
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
+> `[!NOTE`
 
 > [!TIP]
 > Optional information to help a user be more successful.
