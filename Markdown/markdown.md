@@ -35,6 +35,8 @@ flowchart
 > Negative potential consequences of an action.  
 > Use `> [!CAUTION]`
 
+---
+
 ### Also, consider LATEX
 
 Though there are some Github support concerns
