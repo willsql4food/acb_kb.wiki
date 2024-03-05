@@ -1,1 +1,1 @@
-2024 - &copy; Will SQL 4 Food
+&copy; 2024 Will SQL 4 Food
