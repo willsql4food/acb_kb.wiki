@@ -1,4 +1,4 @@
-## A Q & A from SQLBits
+## Q&A Overflow from SQLBits
 ### Some good advice:
 In practical terms, here is what I push clients toward when the use case demands repeatable output:
 
