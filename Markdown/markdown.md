@@ -11,6 +11,10 @@ flowchart
 
     intro --- flow
 ```
+If those links don't work:
+* [Introduction](https://mermaid.js.org/intro/)
+* [Flowchart](https://mermaid.js.org/syntax/flowchart.html)
+
 
 ## Styling Markdown
 
